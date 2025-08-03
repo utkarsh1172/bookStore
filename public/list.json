@@ -1,0 +1,84 @@
+
+   [
+  {
+    "id": 1,
+    "name": "The Time Traveler",
+    "title": "An epic journey through time and space.",
+    "price": 250,
+    "category": "Science Fiction",
+    "image": "https://images.unsplash.com/photo-1544717305-2782549b5136"
+  },
+  {
+    "id": 2,
+    "name": "Cooking Made Easy",
+    "title": "Delicious recipes for everyday meals.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://images.unsplash.com/photo-1496412705862-e0088f16f791"
+  },
+  {
+    "id": 3,
+    "name": "Learn ReactJS",
+    "title": "A complete guide to mastering ReactJS.",
+    "price": 399,
+    "category": "Programming",
+    "image": "https://images.unsplash.com/photo-1584697964403-ae51c29c2799"
+  },
+  {
+    "id": 4,
+    "name": "The Art of War",
+    "title": "Ancient Chinese military strategy classic.",
+    "price": 150,
+    "category": "History",
+    "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f"
+  },
+  {
+    "id": 5,
+    "name": "Yoga for Beginners",
+    "title": "Find your balance with these poses.",
+    "price": 99,
+    "category": "Health",
+    "image": "https://images.unsplash.com/photo-1584467735871-df7f436635f4"
+  },
+  {
+    "id": 6,
+    "name": "Financial Freedom",
+    "title": "Steps to become financially independent.",
+    "price": 299,
+    "category": "Finance",
+    "image": "https://images.unsplash.com/photo-1581090700227-1e8b5caaed5d"
+  },
+  {
+    "id": 7,
+    "name": "Mystery at Moonlight Inn",
+    "title": "A thrilling detective mystery novel.",
+    "price": 180,
+    "category": "Mystery",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66"
+  },
+  {
+    "id": 8,
+    "name": "Creative Writing 101",
+    "title": "Unlock your storytelling potential.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d"
+  },
+  {
+    "id": 9,
+    "name": "Children’s Bedtime Stories",
+    "title": "Wholesome tales for young minds.",
+    "price": 70,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1575320181282-3773711b40f4"
+  },
+  {
+    "id": 10,
+    "name": "The Travel Handbook",
+    "title": "Explore the world like never before.",
+    "price": 225,
+    "category": "Travel",
+    "image": "https://images.unsplash.com/photo-1523906630133-f6934a1ab2b9"
+  }
+
+]
